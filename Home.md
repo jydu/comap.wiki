@@ -2,23 +2,31 @@ CoMap is a package for the evolution-based detection of co-evolving positions in
 
 # News
 
+* 18/04/15 Migrating from Gna! to Github.
+
 # Description
 
-CoMap performs the following tasks:
-* Compute probabilistic substitution maps
-* Test for pairs/groups of sites that do not evolve independently
+With the CoMap package, you can perform the following tasks:
+* Compute probabilistic substitution maps, possibly with biochemical weights (comap)
+* Compute coevolution statistics (correlation, compensation) for all pairs of sites (comap)
+* Test for significance of pairwise statistics using parametric bootstrap (comap)
+* Cluster sites according to a coevolution distance (correlation, compensation) (comap)
+* Test for significance of groups using parametric bootstrap (comap + R script)
+* Perform correction for multiple testing with group statistics (R script)
+* Test if given candidate groups of sites are significantly coevolving (comap)
+* Compute mutual information (MI) based statistics for all pairs of sites (mica)
+* Test significance of MI statistics using various methods (mica)
+* Advanced test of significance of MI statistics, accounting for site-specific substitution rates (mica + R script)  
 
 # Download
 
 CoMap may be downloaded from http://biopp.univ-montp2.fr/repos/. Older versions are available at http://download.gna.org/comap. The source code is available as a .tar.gz archive, and requires the Bio++ libraries (bpp-core, bpp-seq and bpp-phyl) to be installed (see http://biopp.univ-montp2.fr). Static executables are also available for the Linux and Win32 platforms.
 
-# Supplementary material:
-
-Example data sets (supplementary material of the 2007 paper) are frequently updated as the program options change. These files are distributed along with the source code, in the "example" subdirectory.
-
 # Documentation
 
 The documentation of the program is available here [HTML][PDF]. It is distributed along with the program source code.
+
+Example data sets are distributed along with the source code. The 'simple' analyses example contain the minimal set of options required. For more advanced usage, the user can look at the example analyses from the 2007 paper. All examples are updated as the program options change.
 
 # Citation
 
